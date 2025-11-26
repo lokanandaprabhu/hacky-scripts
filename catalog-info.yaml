@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: hacky-scripts
+  annotations:
+    github.com/project-slug: hacky-stuff/hacky-scripts
+spec:
+  type: other
+  owner: hacky-stuff
+  lifecycle: unknown
